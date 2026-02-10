@@ -1,0 +1,34 @@
+{
+  "users": [
+    {
+      "id": "c1b1",
+      "lastName": "DURAIRAJ",
+      "Phone Number": "9935393731",
+      "Email Address": "akashdurairaj5@outlook.com",
+      "firstName": "akash"
+    },
+    {
+      "id": "f3cf",
+      "firstName": "qwd",
+      "lastName": "qwd",
+      "Email Address": "akashdurairaj5@outlook.com",
+      "Phone Number": "9965393731"
+    },
+    {
+      "id": "cc50",
+      "lastName": "DURAIRAJ",
+      "firstName": "AKASH",
+      "Phone Number": "3442489162",
+      "Email Address": "akashdurairaj5@gmail.com",
+      "dob": "2003-08-14",
+      "address": "valangaiman bridge"
+    },
+    {
+      "id": "061f",
+      "firstName": "aa",
+      "lastName": "AKASHDURAIRAJ",
+      "Phone Number": "9344248916",
+      "Email Address": "akashdurairaj5@gmail.com"
+    }
+  ]
+}

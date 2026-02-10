@@ -1,0 +1,68 @@
+.user-list-card {
+    max-width: 1100px;
+    margin: auto;
+    border-radius: 18px;
+    box-shadow: 0 24px 48px rgba(0, 0, 0, 0.35);
+    width: 100%;
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(8px) saturate(120%);
+}
+
+.user-table-cell {
+  max-width: 100px; 
+  white-space: normal;
+  word-wrap: break-word; 
+}
+
+
+.edit-btn {
+    color: #1e90ff !important;
+    font-weight: 600;
+}
+
+.delete-btn {
+    color: #e53935 !important;
+    font-weight: 600;
+}
+
+
+.user-table-header {
+    background: linear-gradient(135deg,
+            #2196f3,
+            #1e88e5);
+    color: #ffffff !important;
+    font-weight: 700 !important;
+    font-size: 0.8rem !important;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+.user-table-header:hover {
+    background: linear-gradient(135deg,
+            #1565c0,
+            #1e88e5);
+    transition: background 0.3s ease;
+}
+
+
+@media (max-width: 768px) {
+    .user-list-content {
+        padding: 18px;
+    }
+
+    .user-table thead {
+        display: none;
+    }
+
+    .user-table tbody td {
+        display: block;
+        padding: 10px 16px;
+    }
+
+    .user-table tbody tr {
+        margin-bottom: 12px;
+        display: block;
+        border-radius: 12px;
+        background: white;
+    }
+}
